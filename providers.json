@@ -1,7 +1,7 @@
 {
   "providers": [
     {
-      "name": "Google (Gemini1)",
+      "name": "Google (Gemini)",
       "icon": "ic_gemini",
       "models": [
         {
