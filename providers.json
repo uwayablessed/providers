@@ -1,0 +1,117 @@
+{
+  "providers": [
+    {
+      "name": "Google (Gemini)",
+      "icon": "ic_gemini",
+      "models": [
+        {
+          "name": "Gemini Carbon",
+          "apiId": "gemini-4-carbon",
+          "tag": "Most Powerful"
+        },
+        {
+          "name": "Gemini Neon",
+          "apiId": "gemini-4-neon",
+          "tag": "Balanced"
+        },
+        {
+          "name": "Gemini Helium",
+          "apiId": "gemini-helium",
+          "tag": "Fastest"
+        },
+        {
+          "name": "Gemini Hydrogen",
+          "apiId": "gemini-4-hydrogen"
+        },
+        {
+          "name": "Gemini 3.8 Flash",
+          "apiId": "gemini-3.8-flash"
+        },
+        {
+          "name": "Gemini 3.6 Flash",
+          "apiId": "gemini-3.6-flash"
+        },
+        {
+          "name": "Gemini 3.5 Flash-Lite",
+          "apiId": "gemini-3.5-flash-lite"
+        },
+        {
+          "name": "Gemini 3.1 Flash-Lite",
+          "apiId": "gemini-3.1-flash-lite"
+        },
+        {
+          "name": "Gemini 3.1 Pro",
+          "apiId": "gemini-3.1-pro-preview"
+        },
+        {
+          "name": "Gemini 3 Flash",
+          "apiId": "gemini-3-flash-preview"
+        }
+      ]
+    },
+    {
+      "name": "OpenAI (ChatGPT)",
+      "icon": "ic_chatgpt",
+      "models": [
+        {
+          "name": "GPT-6.3 Astra",
+          "apiId": "gpt-6.3-astra",
+          "tag": "Most Powerful"
+        },
+        {
+          "name": "GPT-6.2 Sol",
+          "apiId": "gpt-6.2-sol",
+          "tag": "Balanced"
+        },
+        {
+          "name": "GPT-6.1 Terra",
+          "apiId": "gpt-6.1-terra"
+        },
+        {
+          "name": "GPT-6 Luna",
+          "apiId": "gpt-6-luna",
+          "tag": "Fastest"
+        },
+        {
+          "name": "GPT-5.6 Sol",
+          "apiId": "gpt-5.6-sol"
+        },
+        {
+          "name": "GPT-5.6 Terra",
+          "apiId": "gpt-5.6-terra"
+        },
+        {
+          "name": "GPT-5.6 Luna",
+          "apiId": "gpt-5.6-luna"
+        },
+        {
+          "name": "GPT-5.5",
+          "apiId": "gpt-5.5"
+        }
+      ]
+    },
+    {
+      "name": "Anthropic (Claude)",
+      "icon": "ic_claude",
+      "models": [
+        {
+          "name": "Claude Fable 5.2",
+          "apiId": "claude-fable-5-2"
+        },
+        {
+          "name": "Claude Opus 5.6",
+          "apiId": "claude-opus-5-6"
+        },
+        {
+          "name": "Claude Sonnet 5.6",
+          "apiId": "claude-sonnet-5-6"
+        },
+        {
+          "name": "Claude Haiku 5.5",
+          "apiId": "claude-haiku-5-5",
+          "tag": "Fastest"
+        }
+      ]
+    }
+  ]
+}
