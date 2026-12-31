@@ -112,6 +112,17 @@
           "tag": "Fastest"
         }
       ]
+    },
+    {
+      "name": "Other Providers",
+      "icon": "ic_code",
+      "models": [
+        {
+          "name": "Raw Code",
+          "apiId": "raw-code-v1",
+          "tag": "Advanced ONLY"
+        }
+      ]
     }
   ]
 }
